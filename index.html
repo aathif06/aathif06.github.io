@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Travel Form</title>
+  <link rel="icon" href="icon.png">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Application Form</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #00b4db, #0083b0);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background-color: #fff;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 500px;
+      overflow-y: auto;
+      max-height: 95vh;
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 25px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 500;
+      color: #333;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+      transition: border-color 0.3s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #00b4db;
+      outline: none;
+    }
+
+    textarea {
+      resize: none;
+      height: 80px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #00b4db;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #0083b0;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Travel Application Form</h2>
+    <form action="#" method="post">
+      
+      <!-- Personal Information -->
+      <label for="fullname">Name</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" maxlength="10" required>
+
+      <!-- Travel Details -->
+      <label for="destination">Destination</label>
+      <input type="text" id="destination" name="destination" placeholder="Enter travel destination" required>
+
+      <label for="start-date">Departure Date</label>
+      <input type="date" id="start-date" name="start-date" required>
+
+      <label for="end-date">Return Date</label>
+      <input type="date" id="end-date" name="end-date" required>
+
+      <label for="travel-type">Travel Type</label>
+      <select id="travel-type" name="travel-type" required>
+        <option value="">Select type</option>
+        <option value="business">Business</option>
+        <option value="vacation">Vacation</option>
+        <option value="IV">Industrial Visit</option>
+        <option value="family">Family Visit</option>
+        <option value="education">Education</option>
+        <option value="other">Other</option>
+      </select>
+
+      <label for="purpose">Purpose of Travel</label>
+      <textarea id="purpose" name="purpose" placeholder="Explain purpose of your trip" required></textarea>
+
+      <label for="passport">Passport Number</label>
+      <input type="text" id="passport" name="passport" placeholder="Enter passport number" required>
+
+
+
+      <button type="submit">Submit Application</button>
+    </form>
+  </div>
+
+</body>
+</html>
